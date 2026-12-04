@@ -186,7 +186,7 @@ export const ProjectsPage: FC = () => {
             </div>
             <div className={styles["projects__card-links"]}>
               <a
-                href="https://stomatology-k32.vercel.app/"
+                href="https://k32clinic.ru/"
                 className={styles["projects__link"]}
                 target="_blank"
                 rel="noreferrer"
