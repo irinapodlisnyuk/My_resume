@@ -31,7 +31,7 @@ export const ProjectsPage: FC = () => {
                 {t("projects__card-text1")}
               </p>
               <span className={styles["projects__card-stack"]}>
-                Tech stack : HTML, JavaScript, TypeScript, SASS, Webpack
+                Tech stack : HTML, JavaScript, TypeScript, SCSS, Webpack
               </span>
             </div>
             <div className={styles["projects__card-links"]}>
@@ -81,7 +81,7 @@ export const ProjectsPage: FC = () => {
                 {t("projects__card-text2")}
               </p>
               <span className={styles["projects__card-stack"]}>
-                Tech stack : HTML ,TypeScript, React, Vite, SASS
+                Tech stack : HTML ,TypeScript, React, Vite, SCSS
               </span>
             </div>
             <div className={styles["projects__card-links"]}>
@@ -131,7 +131,7 @@ export const ProjectsPage: FC = () => {
                 {t("projects__card-text3")}
               </p>
               <span className={styles["projects__card-stack"]}>
-                Tech stack : HTML, TypeScript, React,Vite, SASS
+                Tech stack : HTML, TypeScript, React,Vite, SCSS
               </span>
             </div>
             <div className={styles["projects__card-links"]}>
@@ -181,7 +181,7 @@ export const ProjectsPage: FC = () => {
                 {t("projects__card-text4")}
               </p>
               <span className={styles["projects__card-stack"]}>
-                Tech stack : HTML, TypeScript, React, SASS
+                Tech stack : HTML, TypeScript, React, SCSS
               </span>
             </div>
             <div className={styles["projects__card-links"]}>
